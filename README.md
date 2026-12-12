@@ -268,7 +268,7 @@ All of these are in Spanish.
 ## How we work
 
 - **Branches:** `main` is the stable version and `develop` is the integration branch. Each task goes in a branch from `develop` (`feat/...`, `fix/...`, `docs/...`).
-- **Pull requests:** every change reaches `develop` through a pull request, with at least one approval from someone in another pair and green CI.
+- **Integration:** to integrate a task, merge its branch into `develop` locally and push `develop` directly. There are no pull requests.
 - **Commits:** [Conventional Commits](https://www.conventionalcommits.org/), all in English: a type (`feat`, `fix`, `docs`, `test`, `refactor`, `style`, `chore`), an optional scope and an imperative description. For example: `feat(documents): add review reminders`.
 
 ### Prisma migrations convention
