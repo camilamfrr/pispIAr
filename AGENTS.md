@@ -51,6 +51,7 @@ Root scripts: `pnpm dev:api`, `pnpm dev:web`, `pnpm build`, `pnpm lint`, `pnpm t
 - `main` is the stable version and `develop` is the integration branch.
 - Each task goes in a branch from `develop`: `feat/...`, `fix/...`, `docs/...`.
 - To integrate a task, merge its branch into `develop` locally and push `develop` directly. There are no pull requests.
+- Before pushing to develop, run `pnpm lint` and `pnpm test` locally; CI runs after the push, so a red CI on develop must be fixed right away.
 - Conventional Commits, all in English: a type (`feat`, `fix`, `docs`, `test`, `refactor`, `style`, `chore`), an optional scope and an imperative description. Example: `feat(documents): add review reminders`.
 
 ## Tests

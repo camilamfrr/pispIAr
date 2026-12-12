@@ -269,6 +269,7 @@ All of these are in Spanish.
 
 - **Branches:** `main` is the stable version and `develop` is the integration branch. Each task goes in a branch from `develop` (`feat/...`, `fix/...`, `docs/...`).
 - **Integration:** to integrate a task, merge its branch into `develop` locally and push `develop` directly. There are no pull requests.
+- **Before pushing:** Before pushing to develop, run `pnpm lint` and `pnpm test` locally; CI runs after the push, so a red CI on develop must be fixed right away.
 - **Commits:** [Conventional Commits](https://www.conventionalcommits.org/), all in English: a type (`feat`, `fix`, `docs`, `test`, `refactor`, `style`, `chore`), an optional scope and an imperative description. For example: `feat(documents): add review reminders`.
 
 ### Prisma migrations convention
